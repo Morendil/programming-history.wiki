@@ -13,6 +13,7 @@ Articles
 
 Lore
 * http://www.catb.org/jargon/html/story-of-mel.html
+* http://otscripts.com/wp-content/uploads/2017/05/Mel-php-tek.pdf
 
 Previous work
 * https://modelviewculture.com/pieces/the-making-of-myths
