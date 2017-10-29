@@ -15,6 +15,7 @@ Lore
 * http://www.catb.org/jargon/html/story-of-mel.html
 * http://otscripts.com/wp-content/uploads/2017/05/Mel-php-tek.pdf
 * ftp://ftp.informatik.uni-stuttgart.de/pub/cm/lgp30/papertapes/Games/bkjck.tx
+* The C2 Wiki (which is itself historically significant)
 
 Previous work
 * https://modelviewculture.com/pieces/the-making-of-myths
