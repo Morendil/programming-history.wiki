@@ -19,3 +19,6 @@ Lore
 
 Previous work
 * https://modelviewculture.com/pieces/the-making-of-myths
+
+Other
+* Point to (and keep supporting) the Internet Archive https://archive.org/about/
