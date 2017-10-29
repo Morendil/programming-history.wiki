@@ -8,7 +8,7 @@ Books
 * https://www.amazon.com/Computer-History-Information-Machine-Technology/dp/0813345901
 * https://www.amazon.com/History-Modern-Computing/dp/0262532034
 
-Articles
+Articles & blogs
 * https://www.snellman.net/blog/archive/2017-04-17-xxx-fixme/
 
 Lore
