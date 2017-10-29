@@ -11,5 +11,8 @@ Books
 Articles
 * https://www.snellman.net/blog/archive/2017-04-17-xxx-fixme/
 
+Lore
+* http://www.catb.org/jargon/html/story-of-mel.html
+
 Previous work
 * https://modelviewculture.com/pieces/the-making-of-myths
