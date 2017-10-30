@@ -10,6 +10,7 @@ Books
 
 Articles & blogs
 * https://www.snellman.net/blog/archive/2017-04-17-xxx-fixme/
+* http://www.sigcis.org/files/A%20brief%20history.pdf
 
 Lore
 * http://www.catb.org/jargon/html/story-of-mel.html
