@@ -10,4 +10,5 @@ Questions we have about history:
 * History of data structures ? How/when did we evolve away from primitive data ?
  * See http://www.sigcis.org/files/A%20brief%20history.pdf
 * How much, if at all, did we exploit the possibilities of self-modifying code ? (cf Priestley)
+* How did Moore end up being so prescient about Moore's Law? Why is it discussed only from 1995? How well can we expect it to hold up?
 * ...
